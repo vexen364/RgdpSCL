@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14">
+<title>RSCL — RickGDPS Spam Challenge List</title>
+<style>
+:root{--bg:#080b14;--p:#101827;--p2:#162238;--line:#293953;--txt:#eef5ff;--muted:#91a1ba;--c:#43e8ff;--m:#ff4fd8;--g:#65f2b0;--y:#ffd36a;--r:#ff7188}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% -10%,#183052 0,transparent 42%),radial-gradient(ellipse at 90% 4%,#35143b 0,transparent 34%),var(--bg);color:var(--txt);font:15px/1.5 system-ui,sans-serif}.wrap{width:min(1120px,calc(100% - 28px));margin:auto}
+header{border-bottom:1px solid #ffffff18;padding:16px 0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--c),#6876ff,var(--m));display:grid;place-items:center;color:#07101b;font-weight:1000;font-size:20px}.brand b{letter-spacing:1.6px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}
+.btn{border:1px solid var(--line);background:#17243a;color:var(--txt);padding:10px 14px;border-radius:10px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{border-color:var(--c)}.primary{background:linear-gradient(100deg,#19bcd5,#6977ff);border:0;color:#06101a}.discord{background:#5865f2;border:0;color:white}
+.hero{padding:38px 0 18px}.kicker{color:var(--c);font-size:11px;letter-spacing:3px;font-weight:800}h1{font-size:clamp(35px,7vw,58px);line-height:1.02;letter-spacing:-2px;margin:10px 0}h1 span{background:linear-gradient(90deg,var(--c),#a2aaff,var(--m));color:transparent;background-clip:text}.desc{color:var(--muted);max-width:720px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}.stat{border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:#111b2cdd}.stat strong{display:block;font-size:24px}.stat small{color:var(--muted);font-size:10px;letter-spacing:1.3px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.panel{border:1px solid var(--line);border-radius:15px;background:#0d1421dd;padding:16px;margin:16px 0}.panel h2{font-size:14px;letter-spacing:1.4px;margin:0 0 12px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:10px;letter-spacing:1px;color:var(--muted)}input,select,textarea{width:100%;background:#0a1120;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:inherit;min-width:0}textarea{resize:vertical}.wide{grid-column:1/-1}.hint{font-size:11px;color:var(--muted);margin:8px 0 0}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 12px}.tools input{flex:1;min-width:180px}.tools select{max-width:190px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px}.tab{border:1px solid var(--line);background:#111b2c;color:var(--muted);padding:9px 13px;border-radius:10px;cursor:pointer;font-weight:800}.tab.active{color:#06101a;background:var(--c);border-color:var(--c)}
+.section{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px}.section b{letter-spacing:1.4px;font-size:13px}.muted{color:var(--muted);font-size:12px}
+.tablebox{border:1px solid var(--line);border-radius:15px;overflow:auto;background:#0d1421dd}table{width:100%;border-collapse:collapse;min-width:760px}th{text-align:left;background:#141f32;color:var(--muted);font-size:10px;letter-spacing:1.2px;padding:12px}td{padding:13px 12px;border-top:1px solid #ffffff0c}tbody tr:hover{background:#17243a88}.rank{color:var(--c);font-weight:900;font-size:17px}.name{font-weight:800}.sub{color:var(--muted);font-size:11px}.pill{display:inline-block;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:800;border:1px solid #65f2b055;color:var(--g);background:#65f2b012}.empty{text-align:center;padding:35px;color:var(--muted)}
+.notice{margin:15px 0 30px;padding:12px 14px;border:1px solid #43e8ff30;background:#43e8ff09;border-radius:11px;color:#b9cbe0;font-size:12px}footer{border-top:1px solid #ffffff15;padding:20px 0 28px;color:var(--muted);font-size:11px}
+@media(max-width:600px){.brand b{font-size:13px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:20px}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.hero{padding-top:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><div class="logo">R</div><div><b>RICKGDPS SPAM LIST</b><small>COMMUNITY CHALLENGE RANKING</small></div></div><a class="btn discord" href="https://discord.gg/3sskWjs88" target="_blank" rel="noopener">Join Discord ↗</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="kicker">RICKGDPS // SPAM CHALLENGES</div><h1>THE <span>SPAM</span><br>LEADERBOARD.</h1><p class="desc">A community ranking hub for spam-focused Geometry Dash levels on RickGDPS. Submit levels, compare CPS and FPS, and discover challenges.</p>
+<div class="stats"><div class="stat"><strong id="total">0</strong><small>SUBMITTED LEVELS</small></div><div class="stat"><strong id="topCps">—</strong><small>HIGHEST CPS</small></div><div class="stat"><strong id="topFps">—</strong><small>HIGHEST FPS</small></div></div></section>
+
+<section class="panel" id="submitPanel"><h2>＋ SUBMIT A LEVEL</h2>
+<form id="levelForm"><div class="formgrid">
+<div class="field"><label for="name">LEVEL NAME *</label><input id="name" required maxlength="70" placeholder="Level name"></div>
+<div class="field"><label for="creator">CREATOR *</label><input id="creator" required maxlength="50" placeholder="Creator name"></div>
+<div class="field"><label for="levelid">RICKGDPS LEVEL ID</label><input id="levelid" maxlength="30" placeholder="Level ID (optional)"></div>
+<div class="field"><label for="cps">LONG / PEAK CPS *</label><input id="cps" type="number" min="0" max="100000" step="0.1" required placeholder="e.g. 18"></div>
+<div class="field"><label for="fps">FPS REQUIREMENT / TARGET *</label><input id="fps" type="number" min="1" max="1000000" step="1" required placeholder="e.g. 240"></div>
+<div class="field"><label for="duration">LONG CPS DURATION</label><input id="duration" maxlength="40" placeholder="e.g. 00:45 or 10 minutes"></div>
+<div class="field"><label for="category">CATEGORY</label><select id="category"><option>Spam Challenge</option><option>Long CPS</option><option>High FPS</option><option>Long CPS + High FPS</option></select></div>
+<div class="field"><label for="video">SHOWCASE / PROOF URL</label><input id="video" type="url" placeholder="https://..."></div>
+<div class="field wide"><label for="notes">NOTES</label><textarea id="notes" rows="2" maxlength="240" placeholder="Extra details (optional)"></textarea></div>
+</div><div class="actions"><button class="btn primary" type="submit">Submit Level</button><button class="btn" type="reset">Clear</button></div></form>
+<p class="hint">Submissions appear in this browser's list immediately. Add reliable proof links so the community can review the stats.</p></section>
+
+<div class="actions"><button class="btn" id="roulette">🎲 Level Roulette</button><span class="muted" id="rouletteResult" aria-live="polite"></span></div>
+<div class="tabs"><button class="tab active" data-tab="cps">TOP CPS</button><button class="tab" data-tab="fps">TOP FPS</button><button class="tab" data-tab="long">LONG CPS</button><button class="tab" data-tab="all">ALL LEVELS</button></div>
+<div class="tools"><input id="search" type="search" placeholder="Search level or creator..."><select id="categoryFilter"><option value="all">All categories</option><option>Spam Challenge</option><option>Long CPS</option><option>High FPS</option><option>Long CPS + High FPS</option></select></div>
+<div class="section"><b id="listTitle">◈ TOP CPS RANKING</b><span class="muted" id="count">0 results</span></div>
+<div class="tablebox"><table><thead><tr><th>RANK</th><th>LEVEL / CREATOR</th><th>LONG / PEAK CPS</th><th>FPS</th><th>DURATION</th><th>CATEGORY</th><th>PROOF</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty">No levels submitted yet. Be the first!</div></div>
+<div class="notice"><b>Important:</b> This standalone version saves submissions in the current browser only (local storage). GitHub Pages visitors will not share one common list until a shared database/backend is connected. Submissions are community-provided and are not automatically verified.</div>
+</main><footer><div class="wrap">RSCL · RICKGDPS SPAM CHALLENGE LIST <span style="float:right">DARK NEON COMMUNITY EDITION</span></div></footer>
+<script>
+const KEY='rscl_community_levels_v3';let levels=[];let currentTab='cps';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||'[]');levels=Array.isArray(x)?x:[]}catch{levels=[]}}
+function save(){localStorage.setItem(KEY,JSON.stringify(levels));render()}
+function render(){
+ const q=$('search').value.toLowerCase().trim(),cat=$('categoryFilter').value;
+ let a=levels.filter(x=>(cat==='all'||x.category===cat)&&[x.name,x.creator,x.levelid,x.notes].join(' ').toLowerCase().includes(q));
+ if(currentTab==='cps')a.sort((x,y)=>y.cps-x.cps);
+ if(currentTab==='fps')a.sort((x,y)=>y.fps-x.fps);
+ if(currentTab==='long')a.sort((x,y)=>y.durationSeconds-x.durationSeconds||y.cps-x.cps);
+ if(currentTab==='all')a.sort((x,y)=>y.createdAt-x.createdAt);
+ $('total').textContent=levels.length;
+ $('topCps').textContent=levels.length?Math.max(...levels.map(x=>x.cps))+'':'—';
+ $('topFps').textContent=levels.length?Math.max(...levels.map(x=>x.fps)).toLocaleString()+'':'—';
+ $('count').textContent=a.length+' result'+(a.length===1?'':'s');
+ $('listTitle').textContent={cps:'◈ TOP CPS RANKING',fps:'◈ TOP FPS RANKING',long:'◈ LONG CPS RANKING',all:'◈ ALL SUBMITTED LEVELS'}[currentTab];
+ $('empty').style.display=a.length?'none':'block';
+ $('rows').innerHTML=a.map((x,i)=>`<tr><td class="rank">#${i+1}</td><td><div class="name">${esc(x.name)}</div><div class="sub">${esc(x.creator)}${x.levelid?' · ID '+esc(x.levelid):''}</div></td><td>${Number(x.cps).toLocaleString()} CPS</td><td>${Number(x.fps).toLocaleString()} FPS</td><td>${esc(x.duration||'—')}</td><td><span class="pill">${esc(x.category)}</span></td><td>${x.video?`<a href="${esc(x.video)}" target="_blank" rel="noopener">Open ↗</a>`:'—'}</td></tr>`).join('');
+}
+$('levelForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=$('name').value.trim(),creator=$('creator').value.trim(),cps=Number($('cps').value),fps=Number($('fps').value);
+ if(!name||!creator||!Number.isFinite(cps)||cps<0||!Number.isFinite(fps)||fps<1){alert('Please complete the required fields with valid values.');return}
+ const duration=$('duration').value.trim();
+ const match=duration.match(/(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?\s*(?:(\d+)\s*s)?/i);
+ let durationSeconds=0;
+ if(match && (match[1]||match[2]||match[3]))durationSeconds=(Number(match[1]||0)*3600)+(Number(match[2]||0)*60)+Number(match[3]||0);
+ else {const colon=duration.match(/^(\d{1,2}):(\d{2})$/);if(colon)durationSeconds=Number(colon[1])*60+Number(colon[2])}
+ levels.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),name,creator,levelid:$('levelid').value.trim(),cps,fps,duration,durationSeconds,category:$('category').value,video:$('video').value.trim(),notes:$('notes').value.trim(),createdAt:Date.now()});
+ save();e.target.reset();alert('Level submitted to this browser list!');
+});
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));currentTab=b.dataset.tab;render()}));
+$('search').addEventListener('input',render);$('categoryFilter').addEventListener('change',render);
+$('roulette').addEventListener('click',()=>{if(!levels.length){$('rouletteResult').textContent='No levels yet — submit one first!';return}const x=levels[Math.floor(Math.random()*levels.length)];$('rouletteResult').textContent='Selected: '+x.name+' — '+x.creator});
+load();render();
+</script>
+</body></html>
